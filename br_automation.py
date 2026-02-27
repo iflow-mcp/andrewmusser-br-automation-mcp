@@ -182,5 +182,10 @@ async def opcua_read_write(node_id: str, operation: str = "read", value: str = N
         return f"Error: {e}"
 
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server."""
     mcp.run()
+
+
+if __name__ == "__main__":
+    main()

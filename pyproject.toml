@@ -1,0 +1,21 @@
+[project]
+name = "iflow-mcp-andrewmusser-br-automation"
+version = "0.1.0"
+description = "MCP server for B&R Automation Studio - enables AI assistants to build projects, run simulators, and interact with OPC UA variables"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+    "mcp>=1.0.0",
+    "asyncua>=1.0.0",
+]
+
+[project.scripts]
+br-automation-mcp = "br_automation:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
