@@ -1,6 +1,6 @@
 [project]
 name = "iflow-mcp-andrewmusser-br-automation"
-version = "0.1.0"
+version = "0.1.1"
 description = "MCP server for B&R Automation Studio - enables AI assistants to build projects, run simulators, and interact with OPC UA variables"
 readme = "README.md"
 requires-python = ">=3.10"
